@@ -4,7 +4,7 @@ export const COURSES: Course[] = [
   {
     id: '1',
     title: 'Power BI para Análise de Dados Corporativos',
-    description: 'Transforme dados brutos em insights visuais. Domine DAX, Power Query e criação de Dashboards executivos para tomada de decisão.',
+    description: 'Transforme dados brutos em insights visuais. Domine DAX, Power Query e criaçêo de Dashboards executivos para tomada de decisêo.',
     instructor: 'Ricardo Santos',
     duration: '16h 00m',
     category: 'Produtividade',
@@ -12,15 +12,15 @@ export const COURSES: Course[] = [
     rating: 4.9,
     students: 15400,
     modules: [
-      { title: 'ETL com Power Query', lessons: ['Conexão de Fontes', 'Limpeza de Dados', 'Modelagem Estrela'] },
+      { title: 'ETL com Power Query', lessons: ['Conexêo de Fontes', 'Limpeza de Dados', 'Modelagem Estrela'] },
       { title: 'Fórmulas DAX', lessons: ['Medidas vs Colunas', 'Funções de Tempo', 'Contexto de Linha'] },
-      { title: 'Visualização', lessons: ['Storytelling com Dados', 'Layouts Corporativos', 'Publicação na Nuvem'] }
+      { title: 'Visualizaçêo', lessons: ['Storytelling com Dados', 'Layouts Corporativos', 'Publicaçêo na Nuvem'] }
     ]
   },
   {
     id: '2',
-    title: 'Administração Windows Server Híbrido',
-    description: 'Preparatório para ambientes On-Premise e Nuvem. Gerenciamento de AD DS, DNS, DHCP e integração com Azure.',
+    title: 'Administraçêo Windows Server Híbrido',
+    description: 'Preparatório para ambientes On-Premise e Nuvem. Gerenciamento de AD DS, DNS, DHCP e integraçêo com Azure.',
     instructor: 'Carlos "SysAdmin" Souza',
     duration: '40h 00m',
     category: 'Infraestrutura',
@@ -28,31 +28,31 @@ export const COURSES: Course[] = [
     rating: 4.8,
     students: 8300,
     modules: [
-      { title: 'Deploy e Gerenciamento', lessons: ['Instalação Server Core', 'Windows Admin Center', 'PowerShell Remoting'] },
+      { title: 'Deploy e Gerenciamento', lessons: ['Instalaçêo Server Core', 'Windows Admin Center', 'PowerShell Remoting'] },
       { title: 'Serviços de Rede', lessons: ['DNS Zones', 'DHCP Failover', 'VPN & DirectAccess'] },
       { title: 'Identidade', lessons: ['Active Directory DS', 'Group Policy (GPO)', 'Azure AD Connect'] }
     ]
   },
   {
     id: '3',
-    title: 'ITIL® 4 Foundation: Gestão de Serviços',
-    description: 'Compreenda as melhores práticas globais para gerenciamento de serviços de TI. Foco na criação de valor e alinhamento estratégico.',
+    title: 'ITIL® 4 Foundation: Gestêo de Serviços',
+    description: 'Compreenda as melhores práticas globais para gerenciamento de serviços de TI. Foco na criaçêo de valor e alinhamento estratégico.',
     instructor: 'Fabiana Mello',
     duration: '12h 00m',
-    category: 'Gestão',
+    category: 'Gestêo',
     thumbnail: 'https://picsum.photos/id/3/800/600', // Corporate/Meeting
     rating: 4.7,
     students: 12100,
     modules: [
-      { title: 'Conceitos Chave', lessons: ['Criação de Valor', '4 Dimensões', 'SVS - Sistema de Valor'] },
-      { title: 'Práticas de Gerenciamento', lessons: ['Service Desk', 'Gestão de Incidentes', 'Gestão de Mudanças'] },
+      { title: 'Conceitos Chave', lessons: ['Criaçêo de Valor', '4 Dimensões', 'SVS - Sistema de Valor'] },
+      { title: 'Práticas de Gerenciamento', lessons: ['Service Desk', 'Gestêo de Incidentes', 'Gestêo de Mudanças'] },
       { title: 'Melhoria Contínua', lessons: ['Modelo de Melhoria', 'Princípios Orientadores'] }
     ]
   },
   {
     id: '4',
     title: 'Excel Avançado para Negócios',
-    description: 'Vá além do básico. Tabelas dinâmicas, macros, VBA e funções complexas para automação de planilhas empresariais.',
+    description: 'Vá além do básico. Tabelas dinâmicas, macros, VBA e funções complexas para automaçêo de planilhas empresariais.',
     instructor: 'Roberto Tech',
     duration: '20h 00m',
     category: 'Produtividade',
@@ -61,17 +61,17 @@ export const COURSES: Course[] = [
     students: 25200,
     modules: [
       { title: 'Funções Lógicas e Busca', lessons: ['SE/E/OU Aninhados', 'XLOOKUP vs PROCV', 'ÍNDICE & CORRESP'] },
-      { title: 'Análise de Dados', lessons: ['Tabela Dinâmica Avançada', 'Segmentação de Dados', 'Gráficos Dinâmicos'] },
-      { title: 'Automação', lessons: ['Gravador de Macros', 'Intro ao VBA', 'Formulários'] }
+      { title: 'Análise de Dados', lessons: ['Tabela Dinâmica Avançada', 'Segmentaçêo de Dados', 'Gráficos Dinâmicos'] },
+      { title: 'Automaçêo', lessons: ['Gravador de Macros', 'Intro ao VBA', 'Formulários'] }
     ]
   },
   {
     id: '5',
     title: 'Scrum Master & Agile Leadership',
-    description: 'Metodologias ágeis para gestão de projetos de software e alta performance. Preparação para atuar como facilitador de times ágeis.',
+    description: 'Metodologias ágeis para gestêo de projetos de software e alta performance. Preparaçêo para atuar como facilitador de times ágeis.',
     instructor: 'Lúcia Helena',
     duration: '14h 30m',
-    category: 'Gestão',
+    category: 'Gestêo',
     thumbnail: 'https://picsum.photos/id/201/800/600', // Papers/Work
     rating: 4.6,
     students: 9100,
@@ -83,8 +83,8 @@ export const COURSES: Course[] = [
   },
   {
     id: '6',
-    title: 'Lógica de Programação com Python',
-    description: 'A porta de entrada para o desenvolvimento. Aprenda algoritmos, estruturas de dados e automação com a linguagem mais versátil do mercado.',
+    title: 'Lógica de Programaçêo com Python',
+    description: 'A porta de entrada para o desenvolvimento. Aprenda algoritmos, estruturas de dados e automaçêo com a linguagem mais versátil do mercado.',
     instructor: 'Gabriel Mining',
     duration: '24h 00m',
     category: 'Desenvolvimento',
@@ -93,8 +93,8 @@ export const COURSES: Course[] = [
     students: 18700,
     modules: [
       { title: 'Fundamentos', lessons: ['Variáveis e Tipos', 'Estruturas Condicionais', 'Loops (For/While)'] },
-      { title: 'Estruturas de Dados', lessons: ['Listas e Tuplas', 'Dicionários', 'Manipulação de Strings'] },
-      { title: 'Prática', lessons: ['Automação de Arquivos', 'Consumo de APIs', 'Projeto Final'] }
+      { title: 'Estruturas de Dados', lessons: ['Listas e Tuplas', 'Dicionários', 'Manipulaçêo de Strings'] },
+      { title: 'Prática', lessons: ['Automaçêo de Arquivos', 'Consumo de APIs', 'Projeto Final'] }
     ]
   }
 ];

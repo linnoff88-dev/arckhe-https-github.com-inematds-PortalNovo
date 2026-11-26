@@ -23,12 +23,12 @@ export const Hero: React.FC<HeroProps> = ({ onStartLearning, onTryAI }) => {
         <h1 className="mx-auto max-w-5xl text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-8xl mb-8 leading-tight">
           Tecnologia, Nuvem <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-purple-400 to-cyan-400 animate-gradient-x">
-            & Gestão Estratégica.
+            & Gestêo Estratégica.
           </span>
         </h1>
         
         <p className="mx-auto max-w-2xl text-lg md:text-xl text-slate-400 mb-12 leading-relaxed">
-          O <strong>ARCKHÉ.PRO</strong> é o seu hub de qualificação profissional. Domine ferramentas essenciais como <strong>Power BI, Windows Server e ITIL</strong> com metodologia focada no mercado.
+          O <strong>ARCKHÉ.PRO</strong> é o seu hub de qualificaçêo profissional. Domine ferramentas essenciais como <strong>Power BI, Windows Server e ITIL</strong> com metodologia focada no mercado.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">

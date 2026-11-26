@@ -38,7 +38,7 @@ export const CourseDetail: React.FC<CourseDetailProps> = ({ course, onBack }) =>
                      <Clock className="h-5 w-5 text-brand-400" />
                   </div>
                   <div>
-                    <p className="text-xs text-slate-500 uppercase">Duração</p>
+                    <p className="text-xs text-slate-500 uppercase">Duraçêo</p>
                     <p className="text-white">{course.duration}</p>
                   </div>
                 </div>
@@ -47,7 +47,7 @@ export const CourseDetail: React.FC<CourseDetailProps> = ({ course, onBack }) =>
                     <Star className="h-5 w-5 text-yellow-500" />
                   </div>
                   <div>
-                    <p className="text-xs text-slate-500 uppercase">Avaliação</p>
+                    <p className="text-xs text-slate-500 uppercase">Avaliaçêo</p>
                     <p className="text-white">{course.rating} / 5.0</p>
                   </div>
                 </div>

@@ -7,7 +7,7 @@ const ai = new GoogleGenAI({ apiKey });
 
 export const getLearningPathSuggestion = async (userGoal: string): Promise<string> => {
   if (!apiKey) {
-    return "Erro: API Key não configurada. Por favor, configure a chave no ambiente.";
+    return "Erro: API Key nêo configurada. Por favor, configure a chave no ambiente.";
   }
 
   try {
@@ -17,7 +17,7 @@ export const getLearningPathSuggestion = async (userGoal: string): Promise<strin
       Você representa a plataforma ARCKHÉ.PRO, um centro de treinamento de elite focado em tecnologias corporativas (similar a centros oficiais Microsoft, Cisco, AWS, EXIN).
       O usuário tem o seguinte objetivo: "${userGoal}".
       
-      Crie um roadmap de certificação e estudos (max 300 palavras).
+      Crie um roadmap de certificaçêo e estudos (max 300 palavras).
       O tom deve ser: Corporativo, Estratégico, Focado em Empregabilidade e Certificações.
       
       Estruture a resposta em Markdown:
@@ -25,7 +25,7 @@ export const getLearningPathSuggestion = async (userGoal: string): Promise<strin
       2. **Trilha de Certificações**: Recomende exames oficiais (ex: PL-300, AZ-900, ITIL 4, PSM I) se aplicável.
       3. **Habilidades Técnicas (Hard Skills)**: O que estudar (ex: DAX, PowerShell, Cloud Governance).
       
-      Use emojis sóbrios (💼, 📊, 🖥️). Não invente URLs.
+      Use emojis sóbrios (💼, 📊, 🖥️). Nêo invente URLs.
     `;
 
     const response = await ai.models.generateContent({
@@ -36,6 +36,6 @@ export const getLearningPathSuggestion = async (userGoal: string): Promise<strin
     return response.text || "Processando dados corporativos... tente novamente.";
   } catch (error) {
     console.error("Erro ao chamar Gemini:", error);
-    return "Falha na conexão com o servidor de consultoria. Tente novamente.";
+    return "Falha na conexêo com o servidor de consultoria. Tente novamente.";
   }
 };
