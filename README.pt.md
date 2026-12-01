@@ -1,8 +1,8 @@
-# arckhe-https-github.com-inematds-PortalNovo — ARCKHÉ AI
+# arckhe-https-github.com-linnoff88-dev-PortalNovo — ARCKHÉ AI
 
 > Tradução para português do README original. [English](README.md)
 
-[![arckhe-https-github.com-inematds-PortalNovo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-https-github.com-inematds-PortalNovo/)
+[![arckhe-https-github.com-linnoff88-dev-PortalNovo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-https-github.com-arckhetds-PortalNovo/arckhe-https-github.com-linnoff88-dev-PortalNovo/)
 
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
