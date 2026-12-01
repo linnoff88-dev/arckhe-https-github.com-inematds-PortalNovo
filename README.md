@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 [![arckhe-https-github.com-inematds-PortalNovo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-https-github.com-inematds-PortalNovo/)
 
 <div align="center">
