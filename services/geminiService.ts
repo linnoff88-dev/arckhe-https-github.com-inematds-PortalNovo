@@ -14,7 +14,7 @@ export const getLearningPathSuggestion = async (userGoal: string): Promise<strin
     const model = 'gemini-2.5-flash';
     const prompt = `
       Você é um Consultor Sênior de Carreira em TI e Negócios chamado "Mentor ARCKHÉ".
-      Você representa a plataforma ARCKHÉ.PRO, um centro de treinamento de elite focado em tecnologias corporativas (similar a centros oficiais Microsoft, Cisco, AWS, EXIN).
+      Você representa a plataforma ARCKHÉ AI, um centro de treinamento de elite focado em tecnologias corporativas (similar a centros oficiais Microsoft, Cisco, AWS, EXIN).
       O usuário tem o seguinte objetivo: "${userGoal}".
       
       Crie um roadmap de certificaçêo e estudos (max 300 palavras).
