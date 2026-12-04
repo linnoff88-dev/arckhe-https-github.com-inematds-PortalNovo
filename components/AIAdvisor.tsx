@@ -45,7 +45,7 @@ export const AIAdvisor: React.FC<AIAdvisorProps> = ({ onBack }) => {
             Mentor <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-400">ARCKHÉ</span>
           </h1>
           <p className="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            Inteligência Artificial calibrada para arquitetar sua carreira. Descreva sua ambiçêo e receba um protocolo de estudos.
+            Inteligência Artificial calibrada para arquitetar sua carreira. Descreva sua ambição e receba um protocolo de estudos.
           </p>
         </div>
 

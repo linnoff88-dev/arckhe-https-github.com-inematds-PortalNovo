@@ -1,4 +1,4 @@
-export type Category = 'Infraestrutura' | 'Produtividade' | 'Gestêo' | 'Desenvolvimento';
+export type Category = 'Infraestrutura' | 'Produtividade' | 'Gestão' | 'Desenvolvimento';
 
 export interface Course {
   id: string;

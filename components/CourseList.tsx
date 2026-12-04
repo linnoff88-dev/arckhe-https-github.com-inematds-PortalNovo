@@ -15,7 +15,7 @@ export const CourseList: React.FC<CourseListProps> = ({ onCourseSelect, selected
     ? COURSES 
     : COURSES.filter(c => c.category === selectedCategory);
 
-  const categories: (Category | 'All')[] = ['All', 'Infraestrutura', 'Produtividade', 'Gestêo', 'Desenvolvimento'];
+  const categories: (Category | 'All')[] = ['All', 'Infraestrutura', 'Produtividade', 'Gestão', 'Desenvolvimento'];
 
   return (
     <section id="courses-section" className="py-24 bg-dark-950 relative">
@@ -26,7 +26,7 @@ export const CourseList: React.FC<CourseListProps> = ({ onCourseSelect, selected
         <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-16 gap-6">
           <div>
             <h2 className="text-3xl font-bold text-white tracking-tight">Catálogo de Treinamentos</h2>
-            <p className="mt-2 text-slate-400 max-w-lg">Formaçêo oficial e prática para impulsionar sua carreira em TI e Negócios.</p>
+            <p className="mt-2 text-slate-400 max-w-lg">Formação oficial e prática para impulsionar sua carreira em TI e Negócios.</p>
           </div>
           
           <div className="flex flex-wrap gap-2 bg-white/5 p-1.5 rounded-full border border-white/5">
